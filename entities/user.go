@@ -3,7 +3,7 @@ package entities
 import "time"
 
 type User struct {
-	Id          string    `json:"id"`
+	ID          int       `json:"id"`
 	Email       string    `json:"email"`
 	Phone       string    `json:"phone"`
 	DateOfBirth time.Time `json:"date_of_birth"`
